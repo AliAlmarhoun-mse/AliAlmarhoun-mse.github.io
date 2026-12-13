@@ -14,6 +14,7 @@ from arabic_epub_toolkit import (
     export_jsonl_chunks, export_markdown, isolate_ltr_runs, normalize_arabic, parse_markdown_book,
 )
 from arabic_epub_toolkit.cli import main
+from arabic_epub_toolkit.epub_builder import CSS
 
 SAMPLE = '''---
 title: "كتاب & اختبار"
@@ -62,6 +63,12 @@ class ToolkitTests(unittest.TestCase):
         self.assertIn('dir="ltr"', fragment)
         self.assertIsNone(tree.find("script"))
         self.assertEqual("".join(tree.itertext()), 'قال Python 3.10 <script> & https://example.org/a?b=1&c=2')
+
+    def test_bidi_is_markup_not_forbidden_epub_css(self):
+        self.assertNotIn("direction:", CSS)
+        self.assertNotIn("unicode-bidi:", CSS)
+        tree = ET.fromstring("<p>" + isolate_ltr_runs("نص English 2026") + "</p>")
+        self.assertEqual(tree.find("bdi").get("dir"), "ltr")
 
     def test_parser_structure(self):
         self.assertEqual(self.meta.title, "كتاب & اختبار")

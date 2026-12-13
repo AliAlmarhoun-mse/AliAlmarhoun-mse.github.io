@@ -103,7 +103,7 @@ The EPUB writer targets the [EPUB 3.3 specification](https://www.w3.org/TR/epub-
 The OPF version remains `3.0`, as specified for EPUB 3 publications. It creates an
 uncompressed first `mimetype` entry, an OCF container, an OPF manifest and RTL
 spine, a linked navigation document, and UTF-8 XHTML chapters with `dir="rtl"`
-and language tags. Latin runs are escaped and isolated with `dir="ltr"` spans.
+and language tags. Latin runs are escaped and isolated with `<bdi dir="ltr">`.
 No font is bundled; Arabic shaping and typography depend on the reading system.
 
 JSONL records include `id`, `book_id`, `metadata`, `chapter`, `chapter_index`,

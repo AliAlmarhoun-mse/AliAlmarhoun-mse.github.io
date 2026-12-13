@@ -10,9 +10,9 @@ from zipfile import ZipFile, ZIP_DEFLATED, ZIP_STORED
 from .normalizer import isolate_ltr_runs
 from .parser import BookMetadata, Chapter, book_fingerprint
 
-CSS = """body { direction: rtl; text-align: start; font-family: serif;
+CSS = """body { text-align: start; font-family: serif;
 line-height: 1.9; margin: 5%; } h1, h2, h3 { line-height: 1.5; }
-p { orphans: 2; widows: 2; } .ltr { direction: ltr; unicode-bidi: isolate; }
+p { orphans: 2; widows: 2; }
 blockquote { margin-inline: 1.5em; border-inline-start: .15em solid #888;
 padding-inline-start: 1em; } .verse { text-align: center; break-inside: avoid; }
 .hemistich { display: inline-block; padding-inline: .5em; }

@@ -47,7 +47,7 @@ def isolate_ltr_runs(text: str) -> str:
     position = 0
     for match in _LTR.finditer(text):
         parts.append(html.escape(text[position:match.start()]))
-        parts.append('<span dir="ltr" class="ltr">' + html.escape(match.group()) + '</span>')
+        parts.append('<bdi dir="ltr">' + html.escape(match.group()) + '</bdi>')
         position = match.end()
     parts.append(html.escape(text[position:]))
     return "".join(parts)

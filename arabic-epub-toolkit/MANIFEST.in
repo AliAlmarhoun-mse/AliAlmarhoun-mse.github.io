@@ -1,4 +1,4 @@
-include LICENSE README.md CONTRIBUTING.md PUBLISHING.md
+include LICENSE README.md CONTRIBUTING.md PUBLISHING.md CHANGELOG.md
 recursive-include examples *.py *.md
 prune examples/output
 recursive-include tests *.py

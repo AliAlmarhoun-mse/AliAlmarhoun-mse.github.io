@@ -23,7 +23,7 @@ Before publishing:
 Do not publish a release before the publisher setup is complete. The PyPI workflow
 does not run on ordinary pushes or pull requests. It requires no saved PyPI token.
 
-First merge the toolkit branch so the repository-root workflow exists on the default
-branch. The `aet-v` prefix prevents unrelated website releases from publishing the
+The toolkit and repository-root workflows are maintained on the default branch.
+The `aet-v` prefix prevents unrelated website releases from publishing the
 Python package. The standalone workflow template inside the toolkit folder uses
 `v0.1.0` and `publish.yml`; use that variant only after moving to a dedicated repo.

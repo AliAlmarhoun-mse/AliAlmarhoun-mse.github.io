@@ -19,7 +19,7 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/AliAlmarhoun-mse/AliAlmarhoun-mse.github.io/tree/codex/arabic-epub-toolkit/arabic-epub-toolkit"
+Repository = "https://github.com/AliAlmarhoun-mse/AliAlmarhoun-mse.github.io/tree/main/arabic-epub-toolkit"
 Issues = "https://github.com/AliAlmarhoun-mse/AliAlmarhoun-mse.github.io/issues"
 
 [project.scripts]

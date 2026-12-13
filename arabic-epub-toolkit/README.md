@@ -11,7 +11,7 @@ generate embeddings, or train models. Those integrations remain future work.
 ## Quick start
 
 ```sh
-git clone --branch codex/arabic-epub-toolkit https://github.com/AliAlmarhoun-mse/AliAlmarhoun-mse.github.io.git
+git clone https://github.com/AliAlmarhoun-mse/AliAlmarhoun-mse.github.io.git
 cd AliAlmarhoun-mse.github.io/arabic-epub-toolkit
 python -m pip install -e .
 python -m arabic_epub_toolkit build-epub examples/sample_turath.md -o book.epub
@@ -145,8 +145,8 @@ Before shipping a real book, also inspect it in your target EPUB reading system.
 See [CONTRIBUTING.md](CONTRIBUTING.md) to contribute and
 [PUBLISHING.md](PUBLISHING.md) for the optional PyPI release process.
 
-The toolkit is initially hosted in a subfolder of the website repository on the
-`codex/arabic-epub-toolkit` branch. Repository-root `toolkit-ci.yml` and
+The toolkit is hosted in a subfolder of the website repository on the
+`main` branch. Repository-root `toolkit-ci.yml` and
 `toolkit-publish.yml` workflows handle that layout. The workflows inside this
 folder are standalone templates for a future dedicated repository.
 
